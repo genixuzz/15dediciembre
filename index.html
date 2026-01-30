@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IES 15 de Diciembre</title>
+    <style>
+        /* ESTILOS MUY SIMPLES DENTRO DEL HTML */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+        
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        nav {
+            background: #34495e;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 10px 15px;
+            display: inline-block;
+        }
+        
+        nav a:hover {
+            background: #3498db;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .section {
+            background: white;
+            margin: 20px 0;
+            padding: 30px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        h1, h2, h3 {
+            color: #2c3e50;
+        }
+        
+        .salida {
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 15px 0;
+            background: #ecf0f1;
+        }
+        
+        .btn {
+            background: #e74c3c;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 3px;
+            display: inline-block;
+            margin: 5px;
+        }
+        
+        .btn:hover {
+            background: #c0392b;
+        }
+        
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+        form input, form select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+        }
+        
+        button {
+            background: #2c3e50;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+        }
+        
+        button:hover {
+            background: #3498db;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <h1>INSTITUTO 15 DE DICIEMBRE</h1>
+        <p>Santa Coloma de Gramenet - Centro Educativo</p>
+    </header>
+    
+    <!-- NAVEGACIÓN -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#salidas">Salidas</a>
+        <a href="#comedor">Menú Escolar</a>
+        <a href="https://moodle.elpuig.xeill.net/" target="_blank">Moodle</a>
+    </nav>
+    
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="container">
+        
+        <!-- SECCIÓN INICIO -->
+        <div id="inicio" class="section">
+            <h2>Bienvenidos al IES 15 de Diciembre</h2>
+            <p>Centro educativo comprometido con la excelencia académica y la formación integral de nuestros estudiantes.</p>
+        </div>
+        
+        <!-- SECCIÓN UBICACIÓN -->
+        <div id="ubicacion" class="section">
+            <h2>¿Dónde nos encontramos?</h2>
+            <p><strong>Dirección:</strong> Calle de la Educación, 45</p>
+            <p><strong>Localidad:</strong> 08922 Santa Coloma de Gramenet, Barcelona</p>
+            <p><strong>Transporte público:</strong></p>
+            <ul>
+                <li>Metro: Línea 1 - Estación Santa Coloma</li>
+                <li>Autobús: Líneas 44, 47, 60, 62</li>
+            </ul>
+        </div>
+        
+        <!-- SECCIÓN SALIDAS -->
+        <div id="salidas" class="section">
+            <h2>Próximas Salidas Escolares</h2>
+            
+            <!-- SALIDA 1 -->
+            <div class="salida">
+                <h3>Salida a Montserrat</h3>
+                <p><strong>Fecha:</strong> 4 de Mayo 2024</p>
+                <p><strong>Horario:</strong> 9:00 - 19:00</p>
+                <p><strong>Descripción:</strong> Día 4 de mayo, a las 9:00 partimos de Santa Coloma en autobús. Visitaremos el monasterio de Montserrat y realizaremos una ruta de senderismo educativa. Regreso a las 19:00.</p>
+                <p><strong>Precio:</strong> 25€ (incluye transporte y guía)</p>
+                <a href="#" class="btn" onclick="mostrarInfoMontserrat()">Más información</a>
+            </div>
+            
+            <!-- SALIDA 2 -->
+            <div class="salida">
+                <h3>Salida a Port Aventura</h3>
+                <p><strong>Fecha:</strong> 22 de Abril 2024</p>
+                <p><strong>Horario:</strong> 8:30 - 21:00</p>
+                <p><strong>Descripción:</strong> Día 22 de abril, salida a las 8:30 desde el instituto. Día completo en el parque temático Port Aventura. Incluye transporte y entrada. Regreso a las 21:00.</p>
+                <p><strong>Precio:</strong> 45€</p>
+                <a href="#" class="btn" onclick="mostrarInscripcionPortAventura()">Inscribirse</a>
+            </div>
+            
+            <!-- SALIDA 3 -->
+            <div class="salida">
+                <h3>Salida a CosmoCaixa</h3>
+                <p><strong>Fecha:</strong> 10 de Mayo 2024</p>
+                <p><strong>Horario:</strong> 10:00 - 16:00</p>
+                <p><strong>Descripción:</strong> Día 10 de mayo, salida en transporte público a las 8:45. Visita al museo de la ciencia CosmoCaixa con talleres interactivos de física y biología. Regreso a las 16:30.</p>
+                <p><strong>Precio:</strong> 15€ (entrada + talleres)</p>
+                <a href="#" class="btn" onclick="mostrarDetallesCosmoCaixa()">Ver detalles</a>
+            </div>
+        </div>
+        
+        <!-- SECCIÓN COMEDOR -->
+        <div id="comedor" class="section">
+            <h2>Menú Escolar</h2>
+            <p><strong>Periodo:</strong> 1 de febrero al 20 de junio de 2024</p>
+            
+            <!-- ENLACE AL CALENDARIO -->
+            <div style="text-align: center; margin: 20px 0;">
+                <a href="#" class="btn" onclick="mostrarCalendario()">Ver Calendario Completo de Menús</a>
+            </div>
+            
+            <!-- FORMULARIO DE COMEDOR -->
+            <h3>Solicitud de Servicio de Comedor</h3>
+            <form id="formComedor" onsubmit="enviarSolicitud(event)">
+                <div>
+                    <label><strong>Nombre completo del alumno:</strong></label>
+                    <input type="text" id="nombreAlumno" required>
+                </div>
+                
+                <div>
+                    <label><strong>Curso y grupo:</strong></label>
+                    <input type="text" id="cursoAlumno" required placeholder="Ej: 2º ESO - Grupo A">
+                </div>
+                
+                <div>
+                    <label><strong>Opciones dietéticas:</strong></label><br>
+                    <input type="checkbox" id="opcionHalal"> Comida Halal<br>
+                    <input type="checkbox" id="opcionVegetariano"> Opción vegetariana<br>
+                    <input type="checkbox" id="opcionGluten"> Menú sin gluten<br>
+                    <input type="checkbox" id="opcionLactosa"> Sin lactosa<br>
+                </div>
+                
+                <div>
+                    <label><strong>Alergias alimentarias:</strong></label>
+                    <input type="text" id="alergias" placeholder="Especificar si hay alguna alergia">
+                </div>
+                
+                <div>
+                    <label><strong>Período de inscripción:</strong></label>
+                    <select id="periodo">
+                        <option value="completo">Completo (febrero-junio)</option>
+                        <option value="febrero-marzo">Solo febrero-marzo</option>
+                        <option value="abril-junio">Solo abril-junio</option>
+                    </select>
+                </div>
+                
+                <button type="submit">Enviar solicitud de comedor</button>
+            </form>
+        </div>
+    </div>
+    
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <h3>Contacto</h3>
+            <p><strong>Email:</strong> gestevez@elpuig.xeill.net</p>
+            <p><strong>Teléfono:</strong> 644 708 888</p>
+            <p><strong>Dirección:</strong> Calle de la Educación, 45 - 08922 Santa Coloma de Gramenet</p>
+            <p><strong>Redes sociales:</strong> 
+                Twitter: @ies15diciembre | 
+                Instagram: ies15diciembre | 
+                YouTube: ies15diciembre
+            </p>
+            <p>&copy; 2024 IES 15 de Diciembre - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    
+    <!-- JAVASCRIPT -->
+    <script>
+        // 1. Función para mostrar info de Montserrat
+        function mostrarInfoMontserrat() {
+            alert("INFORMACIÓN DETALLADA - MONTSEERRAT\n\n" +
+                  "Fecha: 4 de mayo 2024\n" +
+                  "Horario: 9:00 - 19:00\n\n" +
+                  "PROGRAMA DEL DÍA:\n" +
+                  "9:00 - Salida en autobús desde Santa Coloma\n" +
+                  "10:30 - Llegada a Montserrat\n" +
+                  "11:00 - Visita guiada al Monasterio\n" +
+                  "13:00 - Comida (cada alumno lleva su comida)\n" +
+                  "14:30 - Ruta de senderismo por la montaña\n" +
+                  "16:30 - Tiempo libre\n" +
+                  "17:30 - Regreso en autobús\n" +
+                  "19:00 - Llegada al instituto\n\n" +
+                  "Precio: 25€ (incluye transporte y guía)\n" +
+                  "Llevar: Calzado cómodo, agua, comida, chubasquero");
+        }
+        
+        // 2. Función para inscripción Port Aventura
+        function mostrarInscripcionPortAventura() {
+            alert("INSCRIPCIÓN - PORT AVENTURA\n\n" +
+                  "Fecha: 22 de abril 2024\n" +
+                  "Horario: 8:30 - 21:00\n\n" +
+                  "PROCESO DE INSCRIPCIÓN:\n" +
+                  "1. Descargar autorización de la web\n" +
+                  "2. Firmar por padres/tutores\n" +
+                  "3. Entregar en secretaría\n" +
+                  "4. Realizar pago de 45€\n" +
+                  "5. Fecha límite: 10 de abril\n\n" +
+                  "INCLUYE:\n" +
+                  "• Transporte en autobús\n" +
+                  "• Entrada al parque\n" +
+                  "• Seguro de accidentes\n\n" +
+                  "NO INCLUYE:\n" +
+                  "• Comida (llevar o comprar en el parque)\n" +
+                  "• Gastos personales");
+        }
+        
+        // 3. Función para detalles CosmoCaixa
+        function mostrarDetallesCosmoCaixa() {
+            alert("DETALLES - COSMOCAIXA\n\n" +
+                  "Fecha: 10 de mayo 2024\n" +
+                  "Horario: 10:00 - 16:00 (salida 8:45)\n\n" +
+                  "ACTIVIDADES INCLUIDAS:\n" +
+                  "• Taller de Electricidad y Magnetismo\n" +
+                  "• Experimento con péndulos\n" +
+                  "• Observación microscópica\n" +
+                  "• Simulador de terremotos\n" +
+                  "• Planetario digital\n\n" +
+                  "OBJETIVOS EDUCATIVOS:\n" +
+                  "• Complementar Física y Química\n" +
+                  "• Refuerzo de Biología\n" +
+                  "• Aprendizaje práctico\n\n" +
+                  "Precio: 15€ (incluye entrada y talleres)\n" +
+                  "Transporte: Público (abono transporte)");
+        }
+        
+        // 4. Función para mostrar calendario
+        function mostrarCalendario() {
+            // Crear ventana emergente con el calendario
+            const ventana = window.open('', 'CalendarioMenus', 'width=900,height=700,scrollbars=yes');
+            
+            const contenido = `
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <title>Calendario de Menús - IES 15 de Diciembre</title>
+                    <style>
+                        body { font-family: Arial; padding: 20px; background: #f9f9f9; }
+                        h1 { color: #2c3e50; text-align: center; }
+                        .mes { margin-bottom: 40px; background: white; padding: 20px; border-radius: 5px; }
+                        table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+                        th { background: #34495e; color: white; padding: 10px; }
+                        td { border: 1px solid #ddd; padding: 8px; }
+                        .festivo { background: #ffebee; }
+                        .lunes { background: #e8f4f8; }
+                        .opciones { font-size: 12px; color: #666; }
+                    </style>
+                </head>
+                <body>
+                    <h1>CALENDARIO DE MENÚS ESCOLARES</h1>
+                    <h2>Período: 1 de Febrero - 20 de Junio 2024</h2>
+                    
+                    <div class="mes">
+                        <h3>FEBRERO 2024</h3>
+                        <table>
+                            <tr><th>Día</th><th>Primer Plato</th><th>Segundo Plato</th><th>Postre</th><th>Opciones</th></tr>
+                            <tr><td>Jue 1</td><td>Lentejas estofadas</td><td>Pechuga de pollo</td><td>Manzana</td><td>🥩 🌱</td></tr>
+                            <tr><td>Vie 2</td><td>Crema de calabacín</td><td>Merluza al horno</td><td>Yogur</td><td>🌾</td></tr>
+                            <tr class="festivo"><td>Sáb 3</td><td colspan="4">FIN DE SEMANA</td></tr>
+                            <tr class="festivo"><td>Dom 4</td><td colspan="4">FIN DE SEMANA</td></tr>
+                            <tr class="lunes"><td>Lun 5</td><td>Macarrones boloñesa</td><td>Filete de ternera</td><td>Plátano</td><td>🥩</td></tr>
+                            <tr><td>Mar 6</td><td>Ensalada mixta</td><td>Albóndigas</td><td>Flan</td><td>🥩 🌱</td></tr>
+                            <tr><td>Mié 7</td><td>Sopa de fideos</td><td>Tortilla francesa</td><td>Naranja</td><td>🌱 🌾</td></tr>
+                            <tr><td>Jue 8</td><td>Judías verdes</td><td>Pescado empanado</td><td>Yogur</td><td>🌾</td></tr>
+                            <tr><td>Vie 9</td><td>Arroz a la cubana</td><td>Salchichas</td><td>Manzana</td><td>🥩</td></tr>
+                        </table>
+                        <p class="opciones">Leyenda: 🥩 Halal | 🌱 Vegetariano | 🌾 Sin gluten | 🥛 Sin lactosa</p>
+                    </div>
+                    
+                    <div class="mes">
+                        <h3>MARZO 2024</h3>
+                        <table>
+                            <tr><th>Día</th><th>Primer Plato</th><th>Segundo Plato</th><th>Postre</th><th>Opciones</th></tr>
+                            <tr><td>Lun 4</td><td>Potaje de garbanzos</td><td>Pollo asado</td><td>Plátano</td><td>🥩 🌱</td></tr>
+                            <tr><td>Mar 5</td><td>Sopa de letras</td><td>Filete de pescado</td><td>Yogur</td><td>🌾</td></tr>
+                            <tr><td>Mié 6</td><td>Ensalada de pasta</td><td>Hamburguesa</td><td>Fruta del tiempo</td><td>🥩 🌱</td></tr>
+                            <tr><td>Jue 7</td><td>Crema de zanahoria</td><td>Tortilla de patatas</td><td>Naranja</td><td>🌱 🌾</td></tr>
+                            <tr><td>Vie 8</td><td>Lasaña de carne</td><td>Ensalada</td><td>Flan</td><td>🥩</td></tr>
+                        </table>
+                    </div>
+                    
+                    <p><strong>Notas:</strong></p>
+                    <ul>
+                        <li>Los menús se repiten cada 4 semanas</li>
+                        <li>Días festivos no hay servicio de comedor</li>
+                        <li>Las opciones especiales deben solicitarse con antelación</li>
+                        <li>Precio por día: 6.50€</li>
+                    </ul>
+                    
+                    <button onclick="window.print()">Imprimir Calendario</button>
+                    <button onclick="window.close()">Cerrar</button>
+                </body>
+                </html>
+            `;
+            
+            ventana.document.write(contenido);
+            ventana.document.close();
+        }
+        
+        // 5. Función para enviar formulario
+        function enviarSolicitud(event) {
+            event.preventDefault();
+            
+            const nombre = document.getElementById('nombreAlumno').value;
+            const curso = document.getElementById('cursoAlumno').value;
+            
+            // Verificar que se haya marcado alguna opción
+            const opciones = [];
+            if (document.getElementById('opcionHalal').checked) opciones.push('Halal');
+            if (document.getElementById('opcionVegetariano').checked) opciones.push('Vegetariano');
+            if (document.getElementById('opcionGluten').checked) opciones.push('Sin gluten');
+            if (document.getElementById('opcionLactosa').checked) opciones.push('Sin lactosa');
+            
+            alert("SOLICITUD ENVIADA CORRECTAMENTE\n\n" +
+                  "Alumno: " + nombre + "\n" +
+                  "Curso: " + curso + "\n" +
+                  "Opciones: " + (opciones.length > 0 ? opciones.join(', ') : 'Ninguna') + "\n" +
+                  "Alergias: " + (document.getElementById('alergias').value || 'Ninguna') + "\n" +
+                  "Período: " + document.getElementById('periodo').value + "\n\n" +
+                  "Recibirás un email de confirmación en 24 horas.");
+            
+            // Limpiar formulario
+            document.getElementById('formComedor').reset();
+        }
+        
+        // 6. Smooth scroll para enlaces internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId !== '#') {
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
